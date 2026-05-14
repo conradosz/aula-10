@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    char nomeAluno[50];
+    char nomeDisciplina[50];
+    float n1, n2, n3, media;
+
+    printf("Digite o nome do aluno: ");
+    fgets(nomeAluno, sizeof(nomeAluno), stdin);
+
+    printf("Digite o nome da disciplina: ");
+    fgets(nomeDisciplina, sizeof(nomeDisciplina), stdin);
+
+    printf("Digite as 3 notas (separadas por espaço): ");
+    scanf("%f %f %f", &n1, &n2, &n3);
+
+    media = (n1 + n2 + n3) / 3;
+
+    printf("\n--- Resultado ---\n");
+    printf("Disciplina: %s", nomeDisciplina);
+    printf("Média final: %.2f\n", media);
+
+    return 0;
+}
